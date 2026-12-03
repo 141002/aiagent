@@ -23,5 +23,3 @@ python agent.py
 1. Write a Python function in `tools.py`.
 2. Add it to `FUNCTIONS`.
 3. Add a JSON schema to `SCHEMAS` describing it.
-
-That's it — Claude decides when to call it.
